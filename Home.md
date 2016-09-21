@@ -1,6 +1,6 @@
 Обратимся k Марксу:
 
-1. Docker
+### Docker
 
 [Xaker. Знакомимся с основными возможностями Docker](https://xakep.ru/2015/06/01/docker-usage/)
 
@@ -8,6 +8,10 @@
 
 [Xaker. Разные полезные плюшки для Docker](https://xakep.ru/2016/02/04/docker-utilites/)
 
-2. PostgreSQL
+### PostgreSQL
 
 [PostgresqlPro. Сборка PostgreSQL для платформы 1С под Linux](https://postgrespro.ru/products/1c_build)
+
+### 1С
+
+[Инфостарт. Docker-контейнер с 1C-клиентом на ArchLinux](http://infostart.ru/public/548179/)
